@@ -8,6 +8,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**[🚀 Live Application](https://medresearch-ai-nu.vercel.app/)** · **[🎥 Demo Video](https://www.loom.com/share/b798167b3fb24759848d493057c4609b)**
+
+---
 
 ## Overview
 
